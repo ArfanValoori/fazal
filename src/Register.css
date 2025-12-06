@@ -1,0 +1,30 @@
+body{
+    justify-content: center;
+}
+.main{
+  background-color:white;
+  color: black; 
+}
+.head{
+  font-size: 30px;
+}
+.input{
+ height: 30px;
+ width: 230px; 
+ margin: 5px;
+}
+button{
+  height: 50px;
+  width: 500px;
+  background-color: blue;
+  color: white;
+  border-radius: 25px;
+}
+select{
+  width: 480px;
+
+}
+
+
+
+

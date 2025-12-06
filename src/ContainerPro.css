@@ -1,0 +1,61 @@
+.project {
+  font-family: "Poppins", sans-serif;
+  margin-top: 100px;
+}
+
+.project h1 {
+  font-weight: bold;
+}
+
+.project p {
+  margin-bottom: 10px;
+}
+
+.project-card {
+  margin: 10px;
+  padding: 15px;
+  border: none;
+}
+
+.card-container2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+
+
+}
+
+.project-card h4{
+  font-family: "Poppins", sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.project-card p{
+  font-size: small;
+  text-align: center;
+}
+
+.btn2{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.loadmore {
+  background-color: #7b3aed;
+  font-size: small;
+  color: white;
+  padding: 8px 40px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.loadmore:hover {
+  background-color: #e5e5ea;
+}
